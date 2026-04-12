@@ -1,0 +1,65 @@
+{% assign page_url = page.url | absolute_url %}
+{% assign site_url = site.url | default: '' | append: site.baseurl %}
+
+{% if page.url == '/' or page.url == '/index.html' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "{{ site.title | escape }}",
+  "url": "{{ site_url }}",
+  "description": "{{ site.description | strip_html | strip_newlines | escape }}",
+  "author": {
+    "@type": "Person",
+    "name": "{{ site.author.name | escape }}"
+  }
+}
+</script>
+{% endif %}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "{{ site.author.name | escape }}",
+  "url": "{{ site_url }}",
+  "image": "{{ site.author.image }}",
+  "sameAs": [
+    {% assign sameAs = "" %}
+    {% if site.author.github %}"https://github.com/{{ site.author.github }}"{% assign sameAs = "set" %}{% endif %}
+    {% if site.author.linkedin %}{% if sameAs == "set" %},{% endif %}"https://www.linkedin.com/in/{{ site.author.linkedin }}"{% assign sameAs = "set" %}{% endif %}
+    {% if site.author.medium %}{% if sameAs == "set" %},{% endif %}"https://medium.com/@{{ site.author.medium }}"{% endif %}
+  ],
+  "jobTitle": "Android Engineer",
+  "email": "{{ site.author.email | escape }}"
+}
+</script>
+
+{% if page.layout == 'post' %}
+{% assign post_description = page.description | default: page.excerpt | strip_html | strip_newlines | truncate: 160 %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "{{ page.title | escape }}",
+  "description": "{{ post_description | escape }}",
+  "url": "{{ page_url }}",
+  "datePublished": "{{ page.date | date_to_xmlschema }}",
+  "dateModified": "{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
+  "author": {
+    "@type": "Person",
+    "name": "{{ site.author.name | escape }}"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "{{ site.author.name | escape }}",
+    "image": {
+      "@type": "ImageObject",
+      "url": "{{ site.author.image }}"
+    }
+  },
+  "image": "{{ page.image | default: site.author.image }}",
+  "keywords": "{{ page.tags | join: ', ' | escape }}"
+}
+</script>
+{% endif %}
