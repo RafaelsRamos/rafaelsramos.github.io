@@ -3,7 +3,7 @@ title: Google I/O Connect 2023
 tags: [Google I/O,Android]
 style: border
 color: primary
-description: A Google I/O 2023 dissection.
+description: A deep-dive into Google I/O Connect Amsterdam 2023 — covering large screens, foldables, Jetpack Compose, AI, accessibility, and hands-on insights from Google engineers.
 ---
 
 # 🤔 Conference purpose
