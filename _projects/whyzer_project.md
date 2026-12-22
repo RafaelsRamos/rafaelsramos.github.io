@@ -1,13 +1,13 @@
 ---
-name: Quizea
+name: Whyzer
 tools: [Kotlin,Coroutines,Jetpack Compose,Github,Room]
 image: https://i.imgur.com/N8OnTfY.jpg
 description: Personal App
 ---
 
-# [Quizea](https://play.google.com/store/apps/details?id=com.scookie.quizzapp)
+# [Whyzer](https://play.google.com/store/apps/details?id=com.scookie.quizzapp)
 
-The primary goal of Quizea is to facilitate knowledge acquisition by leveraging gamification techniques.
+The primary goal of Whyzer is to facilitate knowledge acquisition by leveraging gamification techniques.
 Learners are presented with tailored quizzes to enhance their understanding of specific topics.
 
 <div style="display: flex;">
