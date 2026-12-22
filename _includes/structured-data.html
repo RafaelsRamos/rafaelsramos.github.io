@@ -30,7 +30,11 @@
     {% if site.author.linkedin %}{% if sameAs == "set" %},{% endif %}"https://www.linkedin.com/in/{{ site.author.linkedin }}"{% assign sameAs = "set" %}{% endif %}
     {% if site.author.medium %}{% if sameAs == "set" %},{% endif %}"https://medium.com/@{{ site.author.medium }}"{% endif %}
   ],
-  "jobTitle": "Android Engineer",
+  "jobTitle": "Senior Android Engineer",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Plain Concepts"
+  },
   "email": "{{ site.author.email | escape }}"
 }
 </script>

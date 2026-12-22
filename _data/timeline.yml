@@ -1,44 +1,55 @@
-- title: Senior Android Engineer, Loom
-  period: 2023 - present
-  description: As a Senior Android Engineer (Freelance) at Loom, I develop software that integrates into Point of Sale devices, facilitating various financial and service-based transactions for end users.
-               My role involves creating software that bridges POS devices with essential services, empowering merchants to offer multiple transaction types through a unified platform.
-               Additionally, I'm developing a merchant application using modern frameworks like Compose MultiPlatform, Ktor, and SQLDelight, allowing merchants to visualize and manage their transactions in real-time with comprehensive business insights.
+- title: Senior Android Engineer, Plain Concepts (previously Ardanis)
+  period: March 2024 - present
+  description: >-
+               I work for <a href="/projects/payzone-project">Payzone</a> (Ireland), first at Ardanis (until October 2026) and now at Plain Concepts, which acquired it.
+               I build and maintain Android applications for POS terminals and a Compose Multiplatform application, in close collaboration with different teams.
+               I drive modern architecture and testing practices, ensure code quality through testing and code reviews,
+               and contribute to technical decisions and the mobile development strategy.
 
 - title: Android Engineer, Farfetch
-  period: 2021 - November 2023
-  description: As an Android Engineer at Farfetch, I maintain and develop new features for the <a href="https://play.google.com/store/apps/details?id=com.farfetch.farfetchshop&hl=en&gl=US&pli=1">Farfetch App</a>.
-               My role encompasses a wide array of responsibilities, such as&#58; Development of new features, maintenance, and the pursuit of exceptional user experiences in collaboration with our Design and Product teams.
-               Planning of feature implementations and architectural decisions in advance, with the aim of optimizing development efficiency and ensuring top-notch product quality.
-               Employed effective task division strategies, breaking down complex features into manageable components to enhance collaboration and facilitate progress tracking.
-               Participated in API definition meetings cross-channels, to represent Android in GraphlQL definitions.
-               Additionally, developed custom tools using Kotlin and JavaScript, to augment the overall productivity and improve output quality of the Mobile cluster (Android and IOS).
+  period: October 2021 - November 2023
+  description: >-
+               I analysed, planned and developed new features for the <a href="https://play.google.com/store/apps/details?id=com.farfetch.farfetchshop&hl=en&gl=US&pli=1">Farfetch App</a>,
+               improved its architecture at both feature and project levels, and released new versions on the Google Play Store.
+               I mentored two junior engineers, presented developed work to shareholders, and met with other companies, such as Google, for collaboration and problem mitigation.
+               I represented Android in cross-channel API definition meetings for GraphQL, and developed tools in Kotlin and JavaScript to improve the productivity and output quality of the Mobile cluster (Android and iOS).
+               I also attended conferences to gather insights for the company, such as <a href="/blog/IO-connect-amsterdam">Google I/O Connect 2023</a>, and recorded a <a href="/blog/mobcast-feature-toggles">Mobcast episode</a> on feature toggles.
 
 - title: Android Engineer, ITSector
-  period: 2020 - 2021
-  description: As an Android Engineer at ITSector, I worked in the development and maintenance 
-               of two major banking applications - <a href="https://play.google.com/store/apps/details?id=wit.android.bcpBankingApp.activoBank">ActivoBank</a> and  <a href="https://play.google.com/store/apps/details?id=wit.android.bcpBankingApp.millennium">Millennium BCP</a>.
-               My responsibilities included ensuring the seamless operation of these platforms by employing clean, modular, and robust coding practices.
-               Collaborated closely with designers and product managers and contributed to the delivery of a sophisticated and reliable product that met the demands of the financial sector.
-               This experience refined my ability to work in cross-functional teams to achieve complex project goals.
-
-- title: Software Engineer, EmotAI
-  period: 2017 - 2019
-  description: During my time at EmotAI, I contributed to a range of innovative projects.
-               My primary responsibilities included developing an API that facilitated the connection of an EEG device to Android smartphones,
-               enabling real-time brain activity monitoring during meditation sessions through a dedicated Android app.
-               Additionally, I developed an API designed for extracting data from video games.
+  period: January 2020 - October 2021
+  description: >-
+               I developed and maintained the Android applications of two major Portuguese banks - <a href="https://play.google.com/store/apps/details?id=wit.android.bcpBankingApp.activoBank">ActivoBank</a> and <a href="https://play.google.com/store/apps/details?id=wit.android.bcpBankingApp.millennium">Millennium BCP</a>.
+               I analysed, planned and developed new features, maintained existing ones, and presented the results to shareholders.
+               I collaborated closely with product owners and designers to reach a great and achievable user experience.
 
 - title: Software Engineer, Neroes (Extracurricular)
-  period: 2018 - 2022
+  period: 2018 - June 2022
   description: As a dedicated software developer at Neroes. Using Unity, I created an engaging and immersive gameplay environment.
                Additionally, I worked on the integration of a Physical EEG device through the development of APIs in C#. This allowed users to interact with the game using their own brain-wave patterns.
                This project was further recognized with the award of an IAPMEI Scholarship.
                This job not only helped improve my technical skills but also sharpened my collaborative spirit in a dynamic startup environment.
 
-- title: Internship, University College of London
-  period: 2016
-  description: Contributed to the development of <a href="http://www.mlnl.cs.ucl.ac.uk/pronto/">PRoNTo</a> toolbox.
+- title: Software Engineer, EmotAI
+  period: January 2018 - November 2019
+  description: During my time at EmotAI, I contributed to a range of innovative projects.
+               My primary responsibilities included developing an API that facilitated the connection of an EEG device to Android smartphones,
+               enabling real-time brain activity monitoring during meditation sessions through a dedicated Android app.
+               Additionally, I developed an API designed for extracting data from video games.
 
-- title: Student, University of Lisbon
-  period: 2013 - 2019
-  description: Graduated in <b>Biomedical and Biophysical Engineering</b>, with a dissertation entitled "Development of a Mobile Platform for Physiological Computing Application" (19/20).
+- title: Master's degree, University of Lisbon
+  period: November 2017 - November 2019
+  description: >-
+               Master's in <b>Biomedical Engineering and Biophysics</b>, with a dissertation entitled "Development of a Mobile Platform for Physiological Computing Applications" (19/20).
+               I developed an Android app that acquired physiological data from a BITalino device through Bluetooth and guided users through stimuli such as videos and meditation.
+
+- title: Bachelor's degree, University of Lisbon
+  period: September 2013 - November 2017
+  description: Bachelor's in <b>Biomedical Engineering and Biophysics</b>.
+
+- title: Academic Tutor, Explicolândia
+  period: January 2017 - September 2017
+  description: Tutored students in Calculus and Physics.
+
+- title: Internship, University College London (UCL)
+  period: May 2016 - September 2016
+  description: Internship in machine learning applied to medical imaging, where I improved the graphical interface of the <a href="http://www.mlnl.cs.ucl.ac.uk/pronto/">PRoNTo</a> toolbox.
