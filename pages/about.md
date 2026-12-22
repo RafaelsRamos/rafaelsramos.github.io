@@ -45,3 +45,14 @@ You can read more about it on my [Payzone project page](/projects/payzone-projec
 <div class="row">
 {% include about/timeline.html %}
 </div>
+
+## Languages
+
+- **Portuguese** - Native or bilingual
+- **English** - Native or bilingual
+- **Italian** - Professional working proficiency
+
+## Volunteering
+
+- **Tech Infrastructure Volunteer, [EMPOWER JRC](https://www.empowerjrc.eu/)** (December 2023 - present) - Contributing my skills as a software engineer to help the organization navigate digital services.
+- **Volunteer food gatherer, CASA - Centro de Apoio ao Sem Abrigo** (May 2014 - June 2014)
