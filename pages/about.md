@@ -24,6 +24,19 @@ I care about clean architecture, solid testing and code quality, and I'm comfort
 I enjoy mentoring other engineers and working closely with product, design and other teams to turn ideas into reliable products.<br>
 Outside work, you'll find me traveling ✈️, playing padel 🎾 and football, running or hiking, listening to a good audiobook, or contributing to open-source projects with friends.
 
+## How I work with AI
+
+I use AI agents, such as Claude Code, as part of my daily work:
+
+- **Ticket refinement** - Clarifying requirements and acceptance criteria before development starts
+- **Development** - Planning and implementing features
+- **Code review** - Getting a second look at code changes
+
+I combine agents in workflows with deterministic tools, such as unit tests, Detekt and Maestro UI tests, so that code quality and acceptance criteria are verified and not left to AI alone.<br>
+You can read more about it on my [Payzone project page](/projects/payzone-project).
+
+<br>
+
 <div class="row">
 {% include about/skills.html title="Programming Expertise" source=site.data.programming-skills %}
 {% include about/skills.html title="Professional Competencies" source=site.data.other-skills %}
