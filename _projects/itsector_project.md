@@ -20,7 +20,7 @@ Millennium BCP, on the other hand, is one of Portugal's largest commercial banks
 
 <br>
 
-My journey as an Android Engineer on these projects started in January 2020 and finalized in September 2021.
+My journey as an Android Engineer on these projects started in January 2020 and ended in October 2021.
 
 These were the technologies that I worked with, during this period:
 

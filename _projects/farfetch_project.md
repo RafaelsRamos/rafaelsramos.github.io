@@ -12,9 +12,9 @@ Farfetch stands as a leading player in the online luxury fashion industry, servi
 
 ![Farfetch App](https://newrelic.com/sites/default/files/styles/1200w/public/2023-06/cover_1260x600_9971897205f28409f68bb8.jpg?itok=qj-261eP)
 
-My journey as an Android Engineer on this project started in October 2021 and is still ongoing. For the most part, it was great!
+My journey as an Android Engineer on this project started in October 2021 and ended in November 2023. For the most part, it was great!
 
-Now that the introductions are complete, here are technologies that I've worked with, during these last 2 years:
+Now that the introductions are complete, here are technologies that I worked with, during those 2 years:
 
 <br>
 
