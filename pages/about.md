@@ -7,15 +7,22 @@ weight: 3
 
 # **About Me**
 
-{% assign career_start = 2017 %}
+{% assign career_start = 2020 %}
 {% assign current_year = 'now' | date: '%Y' | plus: 0 %}
+{% assign current_month = 'now' | date: '%m' | plus: 0 %}
 {% assign years_of_experience = current_year | minus: career_start %}
+{% if current_month >= 10 %}
+{% assign years_of_experience = years_of_experience | plus: 1 | prepend: 'nearly ' %}
+{% else %}
+{% assign years_of_experience = years_of_experience | prepend: 'over ' %}
+{% endif %}
 
-##### Hi I am **{{ site.author.name }}** :wave:<br>
-Android Engineer with more than {{ years_of_experience }} years of experience in Android Development.<br>
-I love helping others and keeping up to speed on new developments in the industry.<br>
-I have a track record of creating tools to help teams improve both their efficiency and output quality.<br>
-I love traveling ✈️, exploring new cultures, eating good food, and staying active through sports like Padel and Tennis 🎾
+##### Hi I am **{{ site.author.name }}**<br>
+Senior Android Engineer based in Lisbon, with {{ years_of_experience }} years of experience building mobile apps for banking, fintech and retail, from Millennium BCP and ActivoBank to Farfetch, and now POS payment terminals for Payzone.<br>
+I work mainly with Kotlin, Jetpack Compose and Kotlin Multiplatform, building shared code and UI with Compose Multiplatform for both Android and iOS.<br>
+I care about clean architecture, solid testing and code quality, and I'm comfortable with REST and GraphQL integrations.<br>
+I enjoy mentoring other engineers and working closely with product, design and other teams to turn ideas into reliable products.<br>
+Outside work, you'll find me traveling ✈️, playing padel 🎾 and football, running or hiking, listening to a good audiobook, or contributing to open-source projects with friends.
 
 <div class="row">
 {% include about/skills.html title="Programming Expertise" source=site.data.programming-skills %}
